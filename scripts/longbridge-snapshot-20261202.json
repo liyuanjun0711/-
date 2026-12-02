@@ -1,0 +1,28 @@
+{
+  "collectedAt": "2026-12-02T18:24:21+08:00",
+  "marketStatus": {
+    "market": "CN",
+    "trade_status": "Closed",
+    "timestamp": "2026-12-02T18:24:21+08:00"
+  },
+  "quotes": [
+    { "symbol": "SZ159740", "price": 0.435, "prevClose": 0.439, "open": 0.439, "high": 0.443, "low": 0.430, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SZ164701", "price": 1.375, "prevClose": 1.386, "open": 1.370, "high": 1.378, "low": 1.365, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SH512710", "price": 0.569, "prevClose": 0.563, "open": 0.564, "high": 0.581, "low": 0.564, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SZ161226", "price": 1.277, "prevClose": 1.284, "open": 1.259, "high": 1.281, "low": 1.256, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SZ159608", "price": 0.804, "prevClose": 0.810, "open": 0.799, "high": 0.810, "low": 0.787, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SZ159241", "price": 0.895, "prevClose": 0.883, "open": 0.886, "high": 0.919, "low": 0.886, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SH562350", "price": 1.079, "prevClose": 1.087, "open": 1.088, "high": 1.088, "low": 1.077, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SZ002090", "price": 8.290, "prevClose": 8.150, "open": 8.290, "high": 8.320, "low": 8.130, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SH601208", "price": 33.070, "prevClose": 32.240, "open": 32.370, "high": 33.920, "low": 32.100, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SH600050", "price": 4.360, "prevClose": 4.410, "open": 4.390, "high": 4.400, "low": 4.360, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SZ002466", "price": 33.680, "prevClose": 33.380, "open": 33.470, "high": 33.940, "low": 33.300, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SH688981", "price": 132.090, "prevClose": 131.000, "open": 132.000, "high": 134.140, "low": 130.000, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true },
+    { "symbol": "SZ161725", "price": 0.588, "prevClose": 0.574, "open": 0.570, "high": 0.592, "low": 0.567, "timestamp": "2026-12-02T15:00:00+08:00", "dailyBarMatched": true }
+  ],
+  "account": {
+    "positions": { "ok": false, "error_code": 403308, "message": "Target API's scope is not in authorized scopes" },
+    "todayOrders": { "ok": false, "error_code": 403308, "message": "Target API's scope is not in authorized scopes" },
+    "todayExecutions": { "ok": false, "error_code": 403308, "message": "Target API's scope is not in authorized scopes" }
+  }
+}

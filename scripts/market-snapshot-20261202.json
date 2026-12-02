@@ -1,0 +1,1609 @@
+{
+  "collectedAt": "2026-12-02T10:32:34.153Z",
+  "collectionMode": "own-proxy-close-plus-three-provider-daily-k-consensus",
+  "expectedDate": "2026-12-02",
+  "quotes": [
+    {
+      "symbol": "SZ159740",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 0.439,
+        "high": 0.443,
+        "low": 0.43,
+        "close": 0.435,
+        "volume": 1909108834,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.439,
+            "high": 0.443,
+            "low": 0.43,
+            "close": 0.435,
+            "volume": 1909108834,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.439,
+            "close": 0.435,
+            "high": 0.443,
+            "low": 0.43,
+            "volume": 1909108800,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.439,
+            "close": 0.435,
+            "high": 0.443,
+            "low": 0.43,
+            "volume": 1909108800,
+            "amount": 831449684.654,
+            "changePercent": -0.91
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "eastmoney",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SZ159740",
+          "name": "恒生科技ETF大成",
+          "code": "159740",
+          "type": "exchange_fund",
+          "market": "SZ",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 15:34:09",
+          "time": "2026-12-02 15:34:09",
+          "quote": {
+            "price": 0.435,
+            "preClose": 0.439,
+            "open": 0.439,
+            "high": 0.443,
+            "low": 0.43,
+            "close": 0.435,
+            "change": -0.004,
+            "changePercent": -0.91,
+            "volume": 1909108800,
+            "amount": 831449684.654
+          },
+          "price": 0.435,
+          "preClose": 0.439,
+          "open": 0.439,
+          "high": 0.443,
+          "low": 0.43,
+          "close": 0.435,
+          "change": -0.004,
+          "changePercent": -0.91,
+          "volume": 1909108800,
+          "amount": 831449684.654,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_6c1ee74711979cc1",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SZ164701",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 1.37,
+        "high": 1.378,
+        "low": 1.365,
+        "close": 1.375,
+        "volume": 12232880,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 1.37,
+            "high": 1.378,
+            "low": 1.365,
+            "close": 1.375,
+            "volume": 12232880,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 1.37,
+            "close": 1.375,
+            "high": 1.378,
+            "low": 1.365,
+            "volume": 12232900,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 1.37,
+            "close": 1.375,
+            "high": 1.378,
+            "low": 1.365,
+            "volume": 12232900,
+            "amount": 16781245.715,
+            "changePercent": -0.79
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "sina",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SZ164701",
+          "name": "黄金LOF",
+          "code": "164701",
+          "type": "exchange_fund",
+          "market": "SZ",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 15:00:00",
+          "time": "2026-12-02 15:00:00",
+          "quote": {
+            "price": 1.375,
+            "preClose": 1.386,
+            "open": 1.37,
+            "high": 1.378,
+            "low": 1.365,
+            "close": 1.375,
+            "change": -0.010999999999999899,
+            "changePercent": -0.7936507936507863,
+            "volume": 12232880,
+            "amount": 16781245.715
+          },
+          "price": 1.375,
+          "preClose": 1.386,
+          "open": 1.37,
+          "high": 1.378,
+          "low": 1.365,
+          "close": 1.375,
+          "change": -0.010999999999999899,
+          "changePercent": -0.7936507936507863,
+          "volume": 12232880,
+          "amount": 16781245.715,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_8cd59bbad834e937",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SH512710",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 0.564,
+        "high": 0.581,
+        "low": 0.564,
+        "close": 0.569,
+        "volume": 524834917,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.564,
+            "high": 0.581,
+            "low": 0.564,
+            "close": 0.569,
+            "volume": 524834917,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.564,
+            "close": 0.569,
+            "high": 0.581,
+            "low": 0.564,
+            "volume": 524834900,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.564,
+            "close": 0.569,
+            "high": 0.581,
+            "low": 0.564,
+            "volume": 524834900,
+            "amount": 300031479,
+            "changePercent": 1.07
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "sina",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SH512710",
+          "name": "军工龙头ETF富国",
+          "code": "512710",
+          "type": "exchange_fund",
+          "market": "SH",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 15:34:58",
+          "time": "2026-12-02 15:34:58",
+          "quote": {
+            "price": 0.569,
+            "preClose": 0.563,
+            "open": 0.564,
+            "high": 0.581,
+            "low": 0.564,
+            "close": 0.569,
+            "change": 0.006000000000000005,
+            "changePercent": 1.0657193605683848,
+            "volume": 524834917,
+            "amount": 300031479
+          },
+          "price": 0.569,
+          "preClose": 0.563,
+          "open": 0.564,
+          "high": 0.581,
+          "low": 0.564,
+          "close": 0.569,
+          "change": 0.006000000000000005,
+          "changePercent": 1.0657193605683848,
+          "volume": 524834917,
+          "amount": 300031479,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_9dd41ebdf8b555b9",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SZ161226",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 1.259,
+        "high": 1.281,
+        "low": 1.256,
+        "close": 1.277,
+        "volume": 80667917,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 1.259,
+            "high": 1.281,
+            "low": 1.256,
+            "close": 1.277,
+            "volume": 80667917,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 1.259,
+            "close": 1.277,
+            "high": 1.281,
+            "low": 1.256,
+            "volume": 80667900,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 1.259,
+            "close": 1.277,
+            "high": 1.281,
+            "low": 1.256,
+            "volume": 80667900,
+            "amount": 102066721.557,
+            "changePercent": -0.55
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "eastmoney",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SZ161226",
+          "name": "国投白银LOF",
+          "code": "161226",
+          "type": "exchange_fund",
+          "market": "SZ",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 15:34:51",
+          "time": "2026-12-02 15:34:51",
+          "quote": {
+            "price": 1.277,
+            "preClose": 1.284,
+            "open": 1.259,
+            "high": 1.281,
+            "low": 1.256,
+            "close": 1.277,
+            "change": -0.007,
+            "changePercent": -0.55,
+            "volume": 80667900,
+            "amount": 102066721.557
+          },
+          "price": 1.277,
+          "preClose": 1.284,
+          "open": 1.259,
+          "high": 1.281,
+          "low": 1.256,
+          "close": 1.277,
+          "change": -0.007,
+          "changePercent": -0.55,
+          "volume": 80667900,
+          "amount": 102066721.557,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_49bcf8d0302539c7",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SZ159608",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 0.799,
+        "high": 0.81,
+        "low": 0.787,
+        "close": 0.804,
+        "volume": 123820948,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.799,
+            "high": 0.81,
+            "low": 0.787,
+            "close": 0.804,
+            "volume": 123820948,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.799,
+            "close": 0.804,
+            "high": 0.81,
+            "low": 0.787,
+            "volume": 123820900,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.799,
+            "close": 0.804,
+            "high": 0.81,
+            "low": 0.787,
+            "volume": 123820900,
+            "amount": 98852853.991,
+            "changePercent": -0.74
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "eastmoney",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SZ159608",
+          "name": "稀有金属ETF广发",
+          "code": "159608",
+          "type": "exchange_fund",
+          "market": "SZ",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 15:34:30",
+          "time": "2026-12-02 15:34:30",
+          "quote": {
+            "price": 0.804,
+            "preClose": 0.81,
+            "open": 0.799,
+            "high": 0.81,
+            "low": 0.787,
+            "close": 0.804,
+            "change": -0.006,
+            "changePercent": -0.74,
+            "volume": 123820900,
+            "amount": 98852853.991
+          },
+          "price": 0.804,
+          "preClose": 0.81,
+          "open": 0.799,
+          "high": 0.81,
+          "low": 0.787,
+          "close": 0.804,
+          "change": -0.006,
+          "changePercent": -0.74,
+          "volume": 123820900,
+          "amount": 98852853.991,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_b00ce9edb842483f",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SZ159241",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 0.886,
+        "high": 0.919,
+        "low": 0.886,
+        "close": 0.895,
+        "volume": 110522100,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.886,
+            "high": 0.919,
+            "low": 0.886,
+            "close": 0.895,
+            "volume": 110522100,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.886,
+            "close": 0.895,
+            "high": 0.919,
+            "low": 0.886,
+            "volume": 110522100,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.886,
+            "close": 0.895,
+            "high": 0.919,
+            "low": 0.886,
+            "volume": 110522100,
+            "amount": 99658181.6,
+            "changePercent": 1.36
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "eastmoney",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SZ159241",
+          "name": "航空航天ETF天弘",
+          "code": "159241",
+          "type": "exchange_fund",
+          "market": "SZ",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 15:34:24",
+          "time": "2026-12-02 15:34:24",
+          "quote": {
+            "price": 0.895,
+            "preClose": 0.883,
+            "open": 0.886,
+            "high": 0.919,
+            "low": 0.886,
+            "close": 0.895,
+            "change": 0.012,
+            "changePercent": 1.36,
+            "volume": 110522100,
+            "amount": 99658181.6
+          },
+          "price": 0.895,
+          "preClose": 0.883,
+          "open": 0.886,
+          "high": 0.919,
+          "low": 0.886,
+          "close": 0.895,
+          "change": 0.012,
+          "changePercent": 1.36,
+          "volume": 110522100,
+          "amount": 99658181.6,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_d298733cd9a0a2df",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SH562350",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 1.088,
+        "high": 1.088,
+        "low": 1.077,
+        "close": 1.079,
+        "volume": 6366700,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 1.088,
+            "high": 1.088,
+            "low": 1.077,
+            "close": 1.079,
+            "volume": 6366700,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 1.088,
+            "close": 1.079,
+            "high": 1.088,
+            "low": 1.077,
+            "volume": 6366700,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 1.088,
+            "close": 1.079,
+            "high": 1.088,
+            "low": 1.077,
+            "volume": 6366700,
+            "amount": 6876627,
+            "changePercent": -0.74
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "sina",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SH562350",
+          "name": "����ETF����",
+          "code": "562350",
+          "type": "exchange_fund",
+          "market": "SH",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 15:00:02",
+          "time": "2026-12-02 15:00:02",
+          "quote": {
+            "price": 1.079,
+            "preClose": 1.087,
+            "open": 1.088,
+            "high": 1.088,
+            "low": 1.077,
+            "close": 1.079,
+            "change": -0.008000000000000007,
+            "changePercent": -0.7359705611775536,
+            "volume": 6366700,
+            "amount": 6876627
+          },
+          "price": 1.079,
+          "preClose": 1.087,
+          "open": 1.088,
+          "high": 1.088,
+          "low": 1.077,
+          "close": 1.079,
+          "change": -0.008000000000000007,
+          "changePercent": -0.7359705611775536,
+          "volume": 6366700,
+          "amount": 6876627,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_135258a7d84dfdbd",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SZ002090",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 8.29,
+        "high": 8.32,
+        "low": 8.13,
+        "close": 8.29,
+        "volume": 4616220,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 8.29,
+            "high": 8.32,
+            "low": 8.13,
+            "close": 8.29,
+            "volume": 4616220,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 8.29,
+            "close": 8.29,
+            "high": 8.32,
+            "low": 8.13,
+            "volume": 4616200,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 8.29,
+            "close": 8.29,
+            "high": 8.32,
+            "low": 8.13,
+            "volume": 4616200,
+            "amount": 37980765.4,
+            "changePercent": 1.72
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "eastmoney",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SZ002090",
+          "name": "金智科技",
+          "code": "002090",
+          "type": "stock",
+          "market": "SZ",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 15:34:33",
+          "time": "2026-12-02 15:34:33",
+          "quote": {
+            "price": 8.29,
+            "preClose": 8.15,
+            "open": 8.29,
+            "high": 8.32,
+            "low": 8.13,
+            "close": 8.29,
+            "change": 0.14,
+            "changePercent": 1.72,
+            "volume": 4616200,
+            "amount": 37980765.4
+          },
+          "price": 8.29,
+          "preClose": 8.15,
+          "open": 8.29,
+          "high": 8.32,
+          "low": 8.13,
+          "close": 8.29,
+          "change": 0.14,
+          "changePercent": 1.72,
+          "volume": 4616200,
+          "amount": 37980765.4,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_163640d3e5d5d257",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SH601208",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 32.37,
+        "high": 33.92,
+        "low": 32.1,
+        "close": 33.07,
+        "volume": 56152025,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 32.37,
+            "high": 33.92,
+            "low": 32.1,
+            "close": 33.07,
+            "volume": 56152025,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 32.37,
+            "close": 33.07,
+            "high": 33.92,
+            "low": 32.1,
+            "volume": 56152000,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 32.37,
+            "close": 33.07,
+            "high": 33.92,
+            "low": 32.1,
+            "volume": 56152000,
+            "amount": 1847808469,
+            "changePercent": 2.57
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "eastmoney",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SH601208",
+          "name": "东材科技",
+          "code": "601208",
+          "type": "stock",
+          "market": "SH",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 16:11:33",
+          "time": "2026-12-02 16:11:33",
+          "quote": {
+            "price": 33.07,
+            "preClose": 32.24,
+            "open": 32.37,
+            "high": 33.92,
+            "low": 32.1,
+            "close": 33.07,
+            "change": 0.83,
+            "changePercent": 2.57,
+            "volume": 56152000,
+            "amount": 1847808469
+          },
+          "price": 33.07,
+          "preClose": 32.24,
+          "open": 32.37,
+          "high": 33.92,
+          "low": 32.1,
+          "close": 33.07,
+          "change": 0.83,
+          "changePercent": 2.57,
+          "volume": 56152000,
+          "amount": 1847808469,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_df43b8a4a7626efb",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SH600050",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 4.39,
+        "high": 4.4,
+        "low": 4.36,
+        "close": 4.36,
+        "volume": 102949124,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 4.39,
+            "high": 4.4,
+            "low": 4.36,
+            "close": 4.36,
+            "volume": 102949124,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 4.39,
+            "close": 4.36,
+            "high": 4.4,
+            "low": 4.36,
+            "volume": 102949100,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 4.39,
+            "close": 4.36,
+            "high": 4.4,
+            "low": 4.36,
+            "volume": 102949100,
+            "amount": 450267832,
+            "changePercent": -1.13
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "eastmoney",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SH600050",
+          "name": "中国联通",
+          "code": "600050",
+          "type": "stock",
+          "market": "SH",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 16:11:38",
+          "time": "2026-12-02 16:11:38",
+          "quote": {
+            "price": 4.36,
+            "preClose": 4.41,
+            "open": 4.39,
+            "high": 4.4,
+            "low": 4.36,
+            "close": 4.36,
+            "change": -0.05,
+            "changePercent": -1.13,
+            "volume": 102949100,
+            "amount": 450267832
+          },
+          "price": 4.36,
+          "preClose": 4.41,
+          "open": 4.39,
+          "high": 4.4,
+          "low": 4.36,
+          "close": 4.36,
+          "change": -0.05,
+          "changePercent": -1.13,
+          "volume": 102949100,
+          "amount": 450267832,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_a0b560d42d6af882",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SZ002466",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 33.47,
+        "high": 33.94,
+        "low": 33.3,
+        "close": 33.68,
+        "volume": 30976824,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 33.47,
+            "high": 33.94,
+            "low": 33.3,
+            "close": 33.68,
+            "volume": 30976824,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 33.47,
+            "close": 33.68,
+            "high": 33.94,
+            "low": 33.3,
+            "volume": 30976800,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 33.47,
+            "close": 33.68,
+            "high": 33.94,
+            "low": 33.3,
+            "volume": 30976800,
+            "amount": 1043733992.95,
+            "changePercent": 0.9
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "sina",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SZ002466",
+          "name": "天齐锂业",
+          "code": "002466",
+          "type": "stock",
+          "market": "SZ",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 15:35:30",
+          "time": "2026-12-02 15:35:30",
+          "quote": {
+            "price": 33.68,
+            "preClose": 33.38,
+            "open": 33.47,
+            "high": 33.94,
+            "low": 33.3,
+            "close": 33.68,
+            "change": 0.29999999999999716,
+            "changePercent": 0.8987417615338441,
+            "volume": 30976824,
+            "amount": 1043733992.95
+          },
+          "price": 33.68,
+          "preClose": 33.38,
+          "open": 33.47,
+          "high": 33.94,
+          "low": 33.3,
+          "close": 33.68,
+          "change": 0.29999999999999716,
+          "changePercent": 0.8987417615338441,
+          "volume": 30976824,
+          "amount": 1043733992.95,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_63d96f2d5efa86c7",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SH688981",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 132,
+        "high": 134.14,
+        "low": 130,
+        "close": 132.09,
+        "volume": 47300269,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 132,
+            "high": 134.14,
+            "low": 130,
+            "close": 132.09,
+            "volume": 47300269,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 132,
+            "close": 132.09,
+            "high": 134.14,
+            "low": 130,
+            "volume": 4730026900,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 132,
+            "close": 132.09,
+            "high": 134.14,
+            "low": 130,
+            "volume": 47300300,
+            "amount": 6252385590,
+            "changePercent": 0.83
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "eastmoney",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SH688981",
+          "name": "中芯国际",
+          "code": "688981",
+          "type": "stock",
+          "market": "SH",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 16:11:57",
+          "time": "2026-12-02 16:11:57",
+          "quote": {
+            "price": 132.09,
+            "preClose": 131,
+            "open": 132,
+            "high": 134.14,
+            "low": 130,
+            "close": 132.09,
+            "change": 1.09,
+            "changePercent": 0.83,
+            "volume": 47300300,
+            "amount": 6252385590
+          },
+          "price": 132.09,
+          "preClose": 131,
+          "open": 132,
+          "high": 134.14,
+          "low": 130,
+          "close": 132.09,
+          "change": 1.09,
+          "changePercent": 0.83,
+          "volume": 47300300,
+          "amount": 6252385590,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_7fa9a95197184849",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    },
+    {
+      "symbol": "SZ161725",
+      "expectedDate": "2026-12-02",
+      "tieOut": true,
+      "consensusCount": 3,
+      "source": "sina",
+      "bar": {
+        "time": "2026-12-02",
+        "open": 0.57,
+        "high": 0.592,
+        "low": 0.567,
+        "close": 0.588,
+        "volume": 68447134,
+        "amount": null
+      },
+      "providerAttempts": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.57,
+            "high": 0.592,
+            "low": 0.567,
+            "close": 0.588,
+            "volume": 68447134,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.57,
+            "close": 0.588,
+            "high": 0.592,
+            "low": 0.567,
+            "volume": 68447100,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "bar": {
+            "time": "2026-12-02",
+            "open": 0.57,
+            "close": 0.588,
+            "high": 0.592,
+            "low": 0.567,
+            "volume": 68447100,
+            "amount": 40005203.36,
+            "changePercent": 2.44
+          }
+        }
+      ],
+      "proxy": {
+        "status": 200,
+        "body": {
+          "ok": true,
+          "source": "eastmoney",
+          "mode": "closed",
+          "marketStatus": "closed",
+          "symbol": "SZ161725",
+          "name": "白酒基金LOF",
+          "code": "161725",
+          "type": "exchange_fund",
+          "market": "SZ",
+          "sourceType": "real",
+          "cached": false,
+          "dataDate": "2026-12-02",
+          "lastUpdated": "2026-12-02 15:34:21",
+          "time": "2026-12-02 15:34:21",
+          "quote": {
+            "price": 0.588,
+            "preClose": 0.574,
+            "open": 0.57,
+            "high": 0.592,
+            "low": 0.567,
+            "close": 0.588,
+            "change": 0.014,
+            "changePercent": 2.44,
+            "volume": 68447100,
+            "amount": 40005203.36
+          },
+          "price": 0.588,
+          "preClose": 0.574,
+          "open": 0.57,
+          "high": 0.592,
+          "low": 0.567,
+          "close": 0.588,
+          "change": 0.014,
+          "changePercent": 2.44,
+          "volume": 68447100,
+          "amount": 40005203.36,
+          "schemaVersion": 4,
+          "scoreVersion": "market-observation-v4.0.0",
+          "snapshotId": "s4_24c88d7d94ec84cf",
+          "generatedAt": "2026-12-02T10:20:00.000Z",
+          "validUntil": "2026-12-02T10:25:00.000Z"
+        },
+        "valid": true,
+        "matchesConsensus": true
+      }
+    }
+  ],
+  "funds": [
+    {
+      "code": "161226",
+      "status": 200,
+      "body": {
+        "Data": {
+          "LSJZList": [
+            {
+              "FSRQ": "2026-12-01",
+              "DWJZ": "1.1501",
+              "LJJZ": "1.1501",
+              "SDATE": null,
+              "ACTUALSYI": "",
+              "NAVTYPE": "1",
+              "JZZZL": "-1.93",
+              "SGZT": "暂停申购",
+              "SHZT": "开放赎回",
+              "FHFCZ": "",
+              "FHFCZ10": "",
+              "FHFCBZ": "",
+              "DTYPE": null,
+              "FHSP": ""
+            },
+            {
+              "FSRQ": "2026-11-30",
+              "DWJZ": "1.1727",
+              "LJJZ": "1.1727",
+              "SDATE": null,
+              "ACTUALSYI": "",
+              "NAVTYPE": "1",
+              "JZZZL": "4.58",
+              "SGZT": "暂停申购",
+              "SHZT": "开放赎回",
+              "FHFCZ": "",
+              "FHFCZ10": "",
+              "FHFCBZ": "",
+              "DTYPE": null,
+              "FHSP": ""
+            },
+            {
+              "FSRQ": "2026-11-27",
+              "DWJZ": "1.1213",
+              "LJJZ": "1.1213",
+              "SDATE": null,
+              "ACTUALSYI": "",
+              "NAVTYPE": "1",
+              "JZZZL": "6.78",
+              "SGZT": "暂停申购",
+              "SHZT": "开放赎回",
+              "FHFCZ": "",
+              "FHFCZ10": "",
+              "FHFCBZ": "",
+              "DTYPE": null,
+              "FHSP": ""
+            },
+            {
+              "FSRQ": "2026-11-26",
+              "DWJZ": "1.0501",
+              "LJJZ": "1.0501",
+              "SDATE": null,
+              "ACTUALSYI": "",
+              "NAVTYPE": "1",
+              "JZZZL": "-3.81",
+              "SGZT": "暂停申购",
+              "SHZT": "开放赎回",
+              "FHFCZ": "",
+              "FHFCZ10": "",
+              "FHFCBZ": "",
+              "DTYPE": null,
+              "FHSP": ""
+            },
+            {
+              "FSRQ": "2026-11-25",
+              "DWJZ": "1.0917",
+              "LJJZ": "1.0917",
+              "SDATE": null,
+              "ACTUALSYI": "",
+              "NAVTYPE": "1",
+              "JZZZL": "-5.71",
+              "SGZT": "暂停申购",
+              "SHZT": "开放赎回",
+              "FHFCZ": "",
+              "FHFCZ10": "",
+              "FHFCBZ": "",
+              "DTYPE": null,
+              "FHSP": ""
+            }
+          ],
+          "FundType": "002",
+          "SYType": null,
+          "isNewType": false,
+          "Feature": "020,411"
+        },
+        "ErrCode": 0,
+        "ErrMsg": null,
+        "TotalCount": 2754,
+        "Expansion": null,
+        "PageSize": 5,
+        "PageIndex": 1
+      }
+    },
+    {
+      "code": "005827",
+      "status": 200,
+      "body": {
+        "Data": {
+          "LSJZList": [
+            {
+              "FSRQ": "2026-12-01",
+              "DWJZ": "1.3771",
+              "LJJZ": "1.3771",
+              "SDATE": null,
+              "ACTUALSYI": "",
+              "NAVTYPE": "1",
+              "JZZZL": "-0.58",
+              "SGZT": "限制大额申购",
+              "SHZT": "开放赎回",
+              "FHFCZ": "",
+              "FHFCZ10": "",
+              "FHFCBZ": "",
+              "DTYPE": null,
+              "FHSP": ""
+            },
+            {
+              "FSRQ": "2026-11-30",
+              "DWJZ": "1.3852",
+              "LJJZ": "1.3852",
+              "SDATE": null,
+              "ACTUALSYI": "",
+              "NAVTYPE": "1",
+              "JZZZL": "1.03",
+              "SGZT": "限制大额申购",
+              "SHZT": "开放赎回",
+              "FHFCZ": "",
+              "FHFCZ10": "",
+              "FHFCBZ": "",
+              "DTYPE": null,
+              "FHSP": ""
+            },
+            {
+              "FSRQ": "2026-11-27",
+              "DWJZ": "1.3711",
+              "LJJZ": "1.3711",
+              "SDATE": null,
+              "ACTUALSYI": "",
+              "NAVTYPE": "1",
+              "JZZZL": "2.62",
+              "SGZT": "限制大额申购",
+              "SHZT": "开放赎回",
+              "FHFCZ": "",
+              "FHFCZ10": "",
+              "FHFCBZ": "",
+              "DTYPE": null,
+              "FHSP": ""
+            },
+            {
+              "FSRQ": "2026-11-26",
+              "DWJZ": "1.3361",
+              "LJJZ": "1.3361",
+              "SDATE": null,
+              "ACTUALSYI": "",
+              "NAVTYPE": "1",
+              "JZZZL": "0.54",
+              "SGZT": "限制大额申购",
+              "SHZT": "开放赎回",
+              "FHFCZ": "",
+              "FHFCZ10": "",
+              "FHFCBZ": "",
+              "DTYPE": null,
+              "FHSP": ""
+            },
+            {
+              "FSRQ": "2026-11-25",
+              "DWJZ": "1.3289",
+              "LJJZ": "1.3289",
+              "SDATE": null,
+              "ACTUALSYI": "",
+              "NAVTYPE": "1",
+              "JZZZL": "-0.51",
+              "SGZT": "限制大额申购",
+              "SHZT": "开放赎回",
+              "FHFCZ": "",
+              "FHFCZ10": "",
+              "FHFCBZ": "",
+              "DTYPE": null,
+              "FHSP": ""
+            }
+          ],
+          "FundType": "002",
+          "SYType": null,
+          "isNewType": false,
+          "Feature": "211,701"
+        },
+        "ErrCode": 0,
+        "ErrMsg": null,
+        "TotalCount": 1975,
+        "Expansion": null,
+        "PageSize": 5,
+        "PageIndex": 1
+      }
+    }
+  ],
+  "runtimeFunds": [
+    {
+      "symbol": "SZ161226",
+      "status": 501,
+      "body": {
+        "ok": false,
+        "mode": "failed",
+        "symbol": "SZ161226",
+        "message": "open fund NAV provider is not connected"
+      }
+    },
+    {
+      "symbol": "OF005827",
+      "status": 501,
+      "body": {
+        "ok": false,
+        "mode": "failed",
+        "symbol": "OF005827",
+        "message": "open fund NAV provider is not connected"
+      }
+    }
+  ]
+}

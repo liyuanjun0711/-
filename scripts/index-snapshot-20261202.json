@@ -1,0 +1,353 @@
+{
+  "collectedAt": "2026-12-02T10:25:23.260Z",
+  "rows": [
+    {
+      "symbol": "SH000001",
+      "name": "上证指数",
+      "providers": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "quote": {
+            "source": "sina",
+            "name": "��ָ֤��",
+            "code": "000001",
+            "type": "stock",
+            "market": "SH",
+            "symbol": "SH000001",
+            "time": "2026-12-02 15:35:57",
+            "price": 3667.7551,
+            "preClose": 3653.2225,
+            "open": 3655.2457,
+            "high": 3682.5842,
+            "low": 3649.2334,
+            "change": 14.532600000000002,
+            "changePercent": 0.3978022143463751,
+            "volume": 478782352,
+            "amount": 835437352073
+          },
+          "lastBar": {
+            "time": "2026-12-02",
+            "open": 3655.246,
+            "high": 3682.584,
+            "low": 3649.233,
+            "close": 3667.755,
+            "volume": 47878235200,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "quote": {
+            "source": "tencent",
+            "name": "��ָ֤��",
+            "code": "000001",
+            "type": "stock",
+            "market": "SH",
+            "symbol": "SH000001",
+            "time": "2026-12-02 16:14:27",
+            "price": 3667.76,
+            "preClose": 3653.22,
+            "open": 3655.25,
+            "high": 3682.58,
+            "low": 3649.23,
+            "change": 14.54,
+            "changePercent": 0.4,
+            "volume": 47878235200,
+            "amount": 835437350000
+          },
+          "lastBar": {
+            "time": "2026-12-02",
+            "open": 3655.25,
+            "close": 3667.76,
+            "high": 3682.58,
+            "low": 3649.23,
+            "volume": 47878235200,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "quote": {
+            "source": "eastmoney",
+            "name": "上证指数",
+            "code": "000001",
+            "type": "stock",
+            "market": "SH",
+            "symbol": "SH000001",
+            "time": "2026-12-02 16:11:57",
+            "price": 3667.76,
+            "preClose": 3653.22,
+            "open": 3655.25,
+            "high": 3682.58,
+            "low": 3649.23,
+            "change": 14.54,
+            "changePercent": 0.4,
+            "volume": 47878235200,
+            "amount": 835437352073.2
+          },
+          "lastBar": {
+            "time": "2026-12-02",
+            "open": 3655.25,
+            "close": 3667.76,
+            "high": 3682.58,
+            "low": 3649.23,
+            "volume": 47878235200,
+            "amount": 835437352073.2,
+            "changePercent": 0.4
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "SZ399001",
+      "name": "深证成指",
+      "providers": [
+        {
+          "provider": "sina",
+          "ok": false,
+          "error": "sina quote does not support open fund realtime"
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "quote": {
+            "source": "tencent",
+            "name": "��֤��ָ",
+            "code": "399001",
+            "type": "open_fund",
+            "market": "SZ",
+            "symbol": "SZ399001",
+            "time": "2026-12-02 16:14:33",
+            "price": 11062.43,
+            "preClose": 11001.46,
+            "open": 11046.89,
+            "high": 11140.06,
+            "low": 10946.99,
+            "change": 60.97,
+            "changePercent": 0.55,
+            "volume": 62128588600,
+            "amount": 982838230000
+          },
+          "lastBar": {
+            "time": "2026-12-02",
+            "open": 11046.89,
+            "close": 11062.43,
+            "high": 11140.06,
+            "low": 10946.99,
+            "volume": 62128588600,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "quote": {
+            "source": "eastmoney",
+            "name": "深证成指",
+            "code": "399001",
+            "type": "open_fund",
+            "market": "SZ",
+            "symbol": "SZ399001",
+            "time": "2026-12-02 16:11:12",
+            "price": 11062.43,
+            "preClose": 11001.46,
+            "open": 11046.89,
+            "high": 11140.06,
+            "low": 10946.99,
+            "change": 60.97,
+            "changePercent": 0.55,
+            "volume": 62128588600,
+            "amount": 982838230519.6696
+          },
+          "lastBar": {
+            "time": "2026-12-02",
+            "open": 11046.89,
+            "close": 11062.43,
+            "high": 11140.06,
+            "low": 10946.99,
+            "volume": 62128588600,
+            "amount": 982838230519.67,
+            "changePercent": 0.55
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "SZ399006",
+      "name": "创业板指",
+      "providers": [
+        {
+          "provider": "sina",
+          "ok": false,
+          "error": "sina quote does not support open fund realtime"
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "quote": {
+            "source": "tencent",
+            "name": "��ҵ��ָ",
+            "code": "399006",
+            "type": "open_fund",
+            "market": "SZ",
+            "symbol": "SZ399006",
+            "time": "2026-12-02 16:14:48",
+            "price": 2484.3,
+            "preClose": 2469.09,
+            "open": 2485.8,
+            "high": 2513.28,
+            "low": 2448.14,
+            "change": 15.21,
+            "changePercent": 0.62,
+            "volume": 19586219900,
+            "amount": 484652360000
+          },
+          "lastBar": {
+            "time": "2026-12-02",
+            "open": 2485.8,
+            "close": 2484.3,
+            "high": 2513.28,
+            "low": 2448.14,
+            "volume": 19586219900,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "quote": {
+            "source": "eastmoney",
+            "name": "创业板指",
+            "code": "399006",
+            "type": "open_fund",
+            "market": "SZ",
+            "symbol": "SZ399006",
+            "time": "2026-12-02 16:11:39",
+            "price": 2484.3,
+            "preClose": 2469.09,
+            "open": 2485.8,
+            "high": 2513.28,
+            "low": 2448.14,
+            "change": 15.21,
+            "changePercent": 0.62,
+            "volume": 20593185100,
+            "amount": 491092992043.25
+          },
+          "lastBar": {
+            "time": "2026-12-02",
+            "open": 2485.8,
+            "close": 2484.3,
+            "high": 2513.28,
+            "low": 2448.14,
+            "volume": 20593185100,
+            "amount": 491092992043.25,
+            "changePercent": 0.62
+          }
+        }
+      ]
+    },
+    {
+      "symbol": "SH000688",
+      "name": "科创50",
+      "providers": [
+        {
+          "provider": "sina",
+          "ok": true,
+          "quote": {
+            "source": "sina",
+            "name": "�ƴ�50",
+            "code": "000688",
+            "type": "stock",
+            "market": "SH",
+            "symbol": "SH000688",
+            "time": "2026-12-02 15:35:39",
+            "price": 1397.7426,
+            "preClose": 1371.6805,
+            "open": 1385.9437,
+            "high": 1414.8993,
+            "low": 1366.0677,
+            "change": 26.0621000000001,
+            "changePercent": 1.9000124300083072,
+            "volume": 10280497,
+            "amount": 116803601323
+          },
+          "lastBar": {
+            "time": "2026-12-02",
+            "open": 1385.944,
+            "high": 1414.899,
+            "low": 1366.068,
+            "close": 1397.743,
+            "volume": 1028049700,
+            "amount": null
+          }
+        },
+        {
+          "provider": "tencent",
+          "ok": true,
+          "quote": {
+            "source": "tencent",
+            "name": "�ƴ�50",
+            "code": "000688",
+            "type": "stock",
+            "market": "SH",
+            "symbol": "SH000688",
+            "time": "2026-12-02 16:14:09",
+            "price": 1397.74,
+            "preClose": 1371.68,
+            "open": 1385.94,
+            "high": 1414.9,
+            "low": 1366.07,
+            "change": 26.06,
+            "changePercent": 1.9,
+            "volume": 1028049700,
+            "amount": 116803600000
+          },
+          "lastBar": {
+            "time": "2026-12-02",
+            "open": 1385.94,
+            "close": 1397.74,
+            "high": 1414.9,
+            "low": 1366.07,
+            "volume": 1028049700,
+            "amount": null
+          }
+        },
+        {
+          "provider": "eastmoney",
+          "ok": true,
+          "quote": {
+            "source": "eastmoney",
+            "name": "科创50",
+            "code": "000688",
+            "type": "stock",
+            "market": "SH",
+            "symbol": "SH000688",
+            "time": "2026-12-02 16:11:39",
+            "price": 1397.74,
+            "preClose": 1371.68,
+            "open": 1385.94,
+            "high": 1414.9,
+            "low": 1366.07,
+            "change": 26.06,
+            "changePercent": 1.9,
+            "volume": 1028049700,
+            "amount": 116803601322.6
+          },
+          "lastBar": {
+            "time": "2026-12-02",
+            "open": 1385.94,
+            "close": 1397.74,
+            "high": 1414.9,
+            "low": 1366.07,
+            "volume": 1028049700,
+            "amount": 116803601322.6,
+            "changePercent": 1.9
+          }
+        }
+      ]
+    }
+  ]
+}
